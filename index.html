@@ -1,0 +1,42 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>QuickCheckout — Shopping Cart & Order Summary</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header class="topbar">
+    <div class="container topbar-inner">
+      <div class="brand">
+        <span class="brand-dot" aria-hidden="true"></span>
+        <span>QuickCheckout</span>
+      </div>
+      <div class="topbar-actions">
+        <span class="demo-flag">Demo · No charge</span>
+        <button id="btn-reset-demo" type="button" class="btn-ghost">Reset</button>
+      </div>
+    </div>
+  </header>
+
+  <main class="container page">
+    <section class="catalog-bar" aria-label="Demo catalog">
+      <div class="catalog-top">
+        <span class="catalog-label">Quick add</span>
+        <div class="promo-bar">
+          <button type="button" class="promo-tag" data-code="WELCOME10">WELCOME10 · 10% off</button>
+          <button type="button" class="promo-tag" data-code="SAVE20">SAVE20 · 20% off</button>
+          <button type="button" class="promo-tag" data-code="FIXED5">FIXED5 · $5 off</button>
+        </div>
+      </div>
+      <div id="catalog-grid" class="catalog-row"></div>
+    </section>
+
+    <div id="checkout-container"></div>
+  </main>
+
+  <script src="checkout.js"></script>
+  <script src="demo.js"></script>
+</body>
+</html>
